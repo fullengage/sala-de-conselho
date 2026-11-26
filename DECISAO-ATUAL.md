@@ -1,6 +1,6 @@
 # Sala de Conselho — DeepB2B
 **Pauta #01:** Escolha da feira-piloto para o Estudo de Cobertura (R$ 7.900) e validação de caixa em 30 dias  
-**Status:** Aguardando ChatGPT | **Data:** 26/11/2026
+**Status:** Pareceres concluídos — aguardando veredito do Richard | **Data:** 26/11/2026
 
 ## 1. Contexto e Restrições (Richard)
 - **Objetivo:** Validar o novo posicionamento da DeepB2B (Inteligência Empresarial e Decisão, sem vender listas de leads) conquistando os primeiros clientes 100% desconhecidos.
@@ -31,9 +31,11 @@
 ---
 
 ## 4. Parecer — ChatGPT (Comercial, Oferta e Pricing)
-- **Feira recomendada:** 
-- **Como empacotar e precificar (R$ 7.900):** 
-- **Abordagem para fechar sem reunião fria:** 
+- **Feira recomendada:** ABIMAD como piloto comercial; Expo Revestir como alternativa. A hipótese de maior espaço não atendido precisa ser confirmada com catálogo, critérios de elegibilidade e match CNPJ.
+- **Como empacotar e precificar (R$ 7.900):** Estudo de Cobertura & Espaços em Branco: universo elegível, penetração por segmento/UF, lacunas e três recomendações de expansão; preço experimental, não validado. Não vender listas nem prometer receita.
+- **Abordagem para fechar sem reunião fria:** enviar ao diretor da promotora uma página com uma descoberta verificável, escopo fechado e proposta; oferecer conversa opcional de 15 minutos. Investigar em paralelo expositores nacionais médios com gatilho de expansão, sem depender da rede Fullweb.
+- **Critério de validação:** contrato pago de empresa desconhecida, custo de entrega e margem; perguntar quem já compra estudos, quanto paga, de quem compra e por que trocaria. Sem nova feature antes da primeira venda.
+- **Ressalva:** não confundir penetração em contas com market share em receita; ausência de expositor não comprova demanda. Calendário, catálogo e orçamento a verificar.
 
 ---
 
